@@ -1,0 +1,3 @@
+Northwest of the continet, a frozen tundra walled off by a mountain range on its South and East borders
+
+The Frozen lands of Kergus house the Spires of [[Allians]] on its most northern coasts with nomadic tribes and bands of warriors calling the rest of the region home. The harsh climate breeds hardened strong warriors but also births creatures and monsters built to survive in the harshest and most competitive of regions. Survival isnt a right here, its an everyday battle

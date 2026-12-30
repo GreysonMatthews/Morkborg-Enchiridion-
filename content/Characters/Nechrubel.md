@@ -1,0 +1,1 @@
+Entity created from the humanities need to understand suffering, is the embodiment of evil essentially, has no physical form after manipulating his body into different beasts and monsters destined to plague the material beings

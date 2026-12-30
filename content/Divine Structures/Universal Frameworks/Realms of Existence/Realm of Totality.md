@@ -1,0 +1,1 @@
+Pure light and darkness at an infinite capacity

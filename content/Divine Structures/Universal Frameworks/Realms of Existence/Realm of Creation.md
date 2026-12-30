@@ -1,0 +1,1 @@
+Birthplace of Ideas e.g evil, suffering, good, 

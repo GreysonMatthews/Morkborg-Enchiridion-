@@ -1,0 +1,1 @@
+Compatibilism is the glue to all, connecting free will and fate through causalities means. Main example is Verhus prophecies, they announced a set outcome yet to be observed but do not fulfil what characters and paths are taken to said outcome. It allows free will and determinism to be mutually compatible 
